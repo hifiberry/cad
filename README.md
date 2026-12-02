@@ -1,0 +1,11 @@
+# HiFiBerry CAD
+
+A collection of 3D models and CAD files for HiFiBerry boards: models of the boards themselves,
+and enclosures, panels and other mechanical parts that go with them.
+
+## Layout
+
+- `boards/` – 3D models of HiFiBerry boards (STEP exports and related files)
+- `enclosure/` – enclosures and panels, grouped by board family
+  - `cm5/` – enclosures for the Compute Module 5 boards (e.g. CM5/Play)
+    - `takachi-pf15-3-10/` – front and rear panel inserts for the Takachi PF15-3-10 plastic case
